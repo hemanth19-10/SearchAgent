@@ -1,0 +1,8 @@
+
+streamlit
+python-dotenv
+openai
+pydantic
+pydantic-ai
+httpx
+requests
