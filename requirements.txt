@@ -9,4 +9,5 @@ requests
 streamlit
 pydantic-ai
 tavily-python
+groq
 python-dotenv
