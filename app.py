@@ -21,8 +21,14 @@ st.markdown("""
 <style>
 
 .stApp {
-    background: linear-gradient(135deg, #101827, #172554);
-    color: white;
+    background: linear-gradient(
+        135deg,
+        #0F172A 10%,
+        #1E1B4B 40%,
+        #312E81 55%,
+        #172554 10%
+    );
+    color: #F8FAFC;
 }
 
 .main-title {
